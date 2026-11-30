@@ -14,7 +14,7 @@ Script Purpose:
 		This stored procedure does not accept any parameters or return any values.
 
 	Usage Example:
-		EXEC sivler.silver;
+		EXEC sivler.load_silver;
 ================================================================================
 */
 CREATE OR ALTER PROCEDURE silver.load_silver AS
