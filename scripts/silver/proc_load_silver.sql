@@ -14,7 +14,7 @@ Script Purpose:
 		This stored procedure does not accept any parameters or return any values.
 
 	Usage Example:
-		EXEC sivler.load_silver;
+		EXEC silver.load_silver;
 ================================================================================
 */
 CREATE OR ALTER PROCEDURE silver.load_silver AS
@@ -192,7 +192,7 @@ BEGIN
 			cntry
 		)
 		SELECT
-			cid,
+			REPLACE(cid, '-', '') cid,
 			CASE
 				WHEN TRIM(cntry) = 'DE' THEN 'Germany'
 				WHEN TRIM(cntry) IN ('US', 'USA') THEN 'United States'
